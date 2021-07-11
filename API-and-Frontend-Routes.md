@@ -17,6 +17,7 @@
 
 - GET
     - `api/movies`
+    - `api/movies/id`
 
 ### Lists routes
 
@@ -24,13 +25,13 @@
     - `api/lists`
 
 - POST
-    - `api/lists`
+    - `api/lists/new`
 
 - PUT
     - `api/lists/:id` 
 
 - DELETE
-    - `api/lists/:id`
+    - `api/lists/delete/:id`
 
 ### Reviews routes
 
@@ -38,13 +39,13 @@
    - `api/reviews`
 
 - POST
-    - `api/reviews`
+    - `api/reviews/new`
 
 - PUT
     - `api/reviews/:id` 
 
 - DELETE
-    - `api/reviews/:id`
+    - `api/reviews/delete/:id`
 
 
 
@@ -58,9 +59,14 @@
 
 ### Movie Routes
 
+- `/movies` Renders all movies
 - `/movies/:id` Renders a movie page 
 
-### Lists routes
+### Lists Routes
 
-- `/users/:id/lists/:id` Renders a specific list page
+- `/lists` Renders all lists 
+- `/lists/:id` Renders a specific list page
 
+### Review Routes
+
+- `/movies/:id/reviews` Renders a movies reviews
