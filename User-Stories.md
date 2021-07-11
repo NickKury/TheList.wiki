@@ -64,10 +64,10 @@
 - If logged in:
   - I can delete my own reviews.
 
-# Friends
+# Follows
 
 - If logged in or logged out:
-  - I can view my own friends and other users friends from a specific user's page.
+  - I can view my own follows and other users follows from a specific user's page.
 
 - If logged in:
-  - I can add or remove friends from my own friends.
+  - I can follow and unfollow users.
