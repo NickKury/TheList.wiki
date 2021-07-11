@@ -4,9 +4,9 @@
    - Users can sign up, log in and log out.
 2. Lists
    - Logged in users can add and remove movies from their "list".
-3. Friends
-   - Logged in users can add and remove friends.
-   - Users can view their friend's lists and add movies to their own list.
+3. Follows
+   - Logged in users can follow and unfollow users.
+   - Users can view their follow's lists and add movies to their own list.
 4. Reviews
    - Logged in users can post, edit, and delete reviews on movies.
 5. Search
